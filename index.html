@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 6</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Assignment 6</h1>
+
+  <section id="part1">
+    <h2>Part 1</h2>
+
+    <div class="task">
+      <h3>Task 0/1. First Script</h3>
+      <p>Check console.</p>
+    </div>
+  </section>
+
+
+  <section id="part2">
+    <h2>Part 2</h2>
+
+    <div class="task">
+      <h3>Task 2. Changing Content</h3>
+      <p id="changeText">Click the button to change this text!</p>
+      <button id="changeBtn">Change Text</button>
+    </div>
+
+    <div class="task">
+      <h3>Task 3. Changing Styles</h3>
+      <div id="styleBox">This is a sample box. Click buttons below!</div>
+      <button id="colorBtn">Toggle Background Color</button>
+      <button id="fontBtn">Toggle Font Size</button>
+    </div>
+
+    <div class="task">
+      <h3>Task 4. Creating & Removing Elements</h3>
+      <ul id="itemList">
+        <li>Item 1</li>
+      </ul>
+      <button id="addItemBtn">Add Item</button>
+      <button id="removeItemBtn">Remove Last Item</button>
+    </div>
+  </section>
+
+  <section id="part3">
+    <h2>Part 3</h2>
+
+    <div class="task">
+      <h3>Task 5. Mouse Events</h3>
+      <div id="mouseBox">Hover over me!</div>
+    </div>
+
+    <div class="task">
+      <h3>Task 6. Keyboard Events</h3>
+      <input type="text" id="keyInput" placeholder="Type something...">
+      <p>Live text: <span id="liveOutput"></span></p>
+    </div>
+
+    <div class="task">
+      <h3>Task 7. Calculator</h3>
+      <input type="number" id="num1" placeholder="First number">
+      <input type="number" id="num2" placeholder="Second number"><br>
+      <button onclick="calculate('add')">+</button>
+      <button onclick="calculate('subtract')">-</button>
+      <button onclick="calculate('multiply')">*</button>
+      <button onclick="calculate('divide')">/</button>
+      <p>Result: <span id="calcResult"></span></p>
+    </div>
+  </section>
+
+  <section id="part4">
+    <h2>Part 4</h2>
+    <div class="todo-container">
+      <div class="todo-list-section">
+        <h3>To-do list</h3>
+        <ul id="taskList" class="task-list"></ul>
+      </div>
+
+      <div class="todo-form-section">
+        <h3>Add new task</h3>
+        <form id="taskForm">
+          <label for="title">Title</label>
+          <input type="text" id="title" placeholder="Enter task title" required>
+
+          <label for="description">Description</label>
+          <textarea id="description" rows="3" placeholder="Enter task details" required></textarea>
+
+          <button type="submit" id="addTaskBtn">Add task</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
